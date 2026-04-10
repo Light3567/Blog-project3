@@ -1,0 +1,271 @@
+
+
+
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Campus Chronicles: Our College Journey</title>
+<style>
+  body { font-family: Arial, Helvetica, sans-serif; background: #f5f0e6; margin: 0; padding: 0; color: #3e2f2f; }
+  header { background: #8b5e3c; color: #fffbe6; text-align: center; padding: 20px; }
+  nav { background: #5c3a21; text-align: center; padding: 10px; }
+  nav a { color: #fffbe6; margin: 0 15px; text-decoration: none; font-weight: bold; }
+  nav a:hover { color: #fdf0e3; }
+  main { max-width: 800px; margin: 20px auto; padding: 0 20px; }
+  .about-section { background: #fdf0e3; border-left: 6px solid #d39b6b; padding: 25px 20px; border-radius: 5px; margin-bottom: 20px; }
+  .about-section h2 { color: #a4623c; }
+  .blog-list { display: flex; flex-direction: column; gap: 20px; }
+  .blog-card { background: white; display: flex; flex-direction: column; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 5px rgba(0,0,0,0.1); text-decoration: none; color: #3e2f2f; transition: transform 0.2s; }
+  .blog-card:hover { transform: scale(1.02); }
+  .blog-card img { width: 100%; height: 200px; object-fit: cover; }
+  .blog-card-content { padding: 15px; }
+  .blog-card-content h3 { margin: 0 0 5px; color: #6e3f1a; }
+  .blog-card-content p { margin: 0; font-style: italic; color: #5c3a21; }
+  .blog-card-content .date { font-size: 0.85em; color: #7a4e2a; margin-top: 5px; }
+  footer { text-align: center; padding: 10px; background: #d9bba3; color: #3e2f2f; margin-top: 40px; }
+
+/* Modal/Second Page */
+.modal { display: none; position: fixed; top:0; left:0; width:100%; height:100%; background: rgba(0,0,0,0.5); overflow:auto; z-index: 1000; }
+.modal-content { background: #fdf0e3; margin: 50px auto; padding: 20px; border-radius: 10px; width: 90%; max-width: 700px; opacity:0; transform: translateY(50px); transition: all 0.5s ease; position: relative; }
+.modal.visible .modal-content { opacity:1; transform: translateY(0); }
+.modal-content h1 { margin-top:0; }
+.closeBtn { background:#8b5e3c; color:#fffbe6; border:none; padding:5px 10px; cursor:pointer; border-radius:5px; position:absolute; top:10px; right:10px; }
+.modal-content .comment { border-bottom:1px solid #ddd; padding:5px 0; }
+.modal-content input, .modal-content textarea { width:100%; padding:10px; margin:5px 0; border-radius:5px; border:1px solid #ccc; }
+.modal-content button#submitComment { float:none; margin-top:5px; }
+.btn-open { background:#8b5e3c; color:#fffbe6; border:none; padding:8px 15px; border-radius:5px; cursor:pointer; margin-top:10px; }
+
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Campus Chronicles: Our College Journey</h1>
+  <p>A collaborative blog documenting college life by Group 2</p>
+</header>
+
+<nav>
+  <a href="index.html">Home</a> |
+  <a href="#blogs">Articles</a> |
+  <a href="#about">About</a> |
+  <a href="#contact">Contact</a>
+</nav>
+
+<main>
+
+<section id="about" class="about-section">
+  <h2>About Us — We Are Group 2</h2>
+  <p>Hi! We are <strong>Group 2</strong>, a team of college students sharing our experiences and journeys through campus life.</p>
+  <p>Members: Arellano, James Ravi; Gragasin, Jason Berg; Manalo, Monica; Pantollano, Kylie Irish; Ybanez, Ianna Beth.</p>
+</section>
+
+<section id="blogs">
+  <h2>Our Articles</h2>
+  <div class="blog-list">
+
+```
+<div class="blog-card">
+  <img src="https://images.pexels.com/photos/4145197/pexels-photo-4145197.jpeg" alt="Student studying and overcoming challenges">
+  <div class="blog-card-content">
+    <h3>Overcoming Challenges: From Stress to Success</h3>
+    <p>by Pantollano, Kylie Irish</p>
+    <p class="date">Published: April 1, 2026</p>
+    <button class="btn-open" data-article="challenge">Read More</button>
+  </div>
+</div>
+
+<div class="blog-card">
+  <img src="https://images.pexels.com/photos/4145190/pexels-photo-4145190.jpeg" alt="Students working together on campus">
+  <div class="blog-card-content">
+    <h3>Mastering Time Management in College</h3>
+    <p>by Ybanez, Ianna Beth</p>
+    <p class="date">Published: April 9, 2026</p>
+    <button class="btn-open" data-article="time">Read More</button>
+  </div>
+</div>
+
+<div class="blog-card">
+  <img src="https://images.pexels.com/photos/4145192/pexels-photo-4145192.jpeg" alt="Group of students at campus club event">
+  <div class="blog-card-content">
+    <h3>Exploring Campus Clubs and Activities</h3>
+    <p>by Gragasin, Jason Berg</p>
+    <p class="date">Published: April 5, 2026</p>
+    <button class="btn-open" data-article="clubs">Read More</button>
+  </div>
+</div>
+
+<div class="blog-card">
+  <img src="https://images.pexels.com/photos/4145236/pexels-photo-4145236.jpeg" alt="Friends discussing on campus">
+  <div class="blog-card-content">
+    <h3>Finding Your Community and Passion in College</h3>
+    <p>by Manalo, Monica</p>
+    <p class="date">Published: March 28, 2026</p>
+    <button class="btn-open" data-article="community">Read More</button>
+  </div>
+</div>
+```
+
+  </div>
+</section>
+
+<section id="contact" class="about-section">
+  <h2>Contact Us</h2>
+  <p>If you want to reach out to Group 2, feel free to email us at <strong>group2@campuschronicles.com</strong> or send us a message here.</p>
+</section>
+
+</main>
+
+<footer>
+  <p>&copy; 2026 Campus Chronicles. All rights reserved.</p>
+</footer>
+
+<!-- Modal -->
+
+<div id="modal" class="modal">
+  <div class="modal-content">
+    <button class="closeBtn">Close</button>
+    <div id="modalBody"></div>
+  </div>
+</div>
+
+<script>
+const articlesContent = {
+  challenge: `<h1>Overcoming Challenges: From Stress to Success</h1>
+<p>by Pantollano, Kylie Irish | Published: April 1, 2026</p>
+<p>Views: 12,347</p>
+<div>
+<p>Overcoming Challenges: From Stress to Success
+by Pantollano, Kylie Irish | Published: April 1, 2026
+
+Views: 12,347
+
+Home | Comments
+College life is a thrilling adventure, but it comes with its fair share of challenges. From tight deadlines to unexpected obstacles, students often feel the pressure of balancing academic, social, and personal responsibilities. The key to thriving amidst stress is learning strategies that build resilience and foster growth.
+
+One of the first steps is acknowledging the challenges rather than ignoring them. Stress can be overwhelming, but identifying its source allows students to take actionable steps toward managing it. Keeping a planner or using digital tools to organize assignments and deadlines can reduce anxiety and create a sense of control.
+
+Time management is essential, but so is self-care. Adequate sleep, balanced meals, and regular exercise play a significant role in mental and physical well-being. Even a short walk or a few minutes of meditation can reset your focus and improve productivity. College isn’t just about grades; it’s about building habits that sustain long-term success.
+
+Another crucial aspect is seeking support. Talking to friends, professors, or counselors can provide perspective and encouragement. Sometimes, sharing experiences with peers facing similar challenges reminds you that you’re not alone. Collaboration, study groups, and mentorship can turn difficult tasks into achievable milestones.
+
+Failures are inevitable, but they’re opportunities to learn. Receiving a lower grade than expected or facing a setback can feel discouraging, but each challenge teaches adaptability, perseverance, and problem-solving. Celebrating small wins along the way, like finishing a tough assignment or improving in a subject, helps maintain motivation and self-confidence.
+
+Ultimately, overcoming challenges is a journey of growth. By developing coping strategies, building a support network, and maintaining self-care routines, students can transform stress into success. Every obstacle conquered adds to your resilience and prepares you for the next step, both in college and beyond.</p>
+<p>One of the first steps is acknowledging the challenges rather than ignoring them...</p>
+<p>Time management is essential, but so is self-care...</p>
+<p>Another crucial aspect is seeking support...</p>
+<p>Failures are inevitable, but they’re opportunities to learn...</p>
+<p>Ultimately, overcoming challenges is a journey of growth...</p>
+</div>
+<h2>Comments</h2>
+<div class="comment"><strong>Alex Rivera:</strong> This article really helped me manage my stress during finals. Thanks, Kylie!</div>
+<div class="comment"><strong>Sophia Li:</strong> Love how practical these tips are. Definitely trying meditation breaks this week.</div>
+<div class="comment"><strong>Michael Tan:</strong> Relatable content. Time management is my biggest struggle!</div>
+<div class="comment"><strong>Emily Chen:</strong> Great insights! Sharing this with my study group.</div>
+<div class="comment"><strong>David Park:</strong> Really shows that setbacks are learning opportunities. Motivating read!</div>
+<h3>Leave a Comment</h3>
+<input type="text" id="name" placeholder="Your name">
+<textarea id="comment" placeholder="Your comment"></textarea>
+
+<button id="submitComment">Submit</button>`,
+
+time: `<h1>Mastering Time Management in College</h1>
+
+<p>by Ybanez, Ianna Beth | Published: April 9, 2026</p>
+<p>Views: 9,845</p>
+<div>
+<p>Time management is one of the most important skills for college success...</p>
+<p>Using planners and scheduling tools helps keep track of assignments...</p>
+<p>Balancing study, work, and rest is essential to maintain mental and physical health...</p>
+<p>Setting realistic goals and prioritizing tasks prevents burnout...</p>
+<p>Small routines like morning planning sessions can boost productivity...</p>
+</div>
+<h2>Comments</h2>
+<div class="comment"><strong>Jane Doe:</strong> This article really helped me organize my week!</div>
+<div class="comment"><strong>John Smith:</strong> Time blocking changed my productivity!</div>
+<h3>Leave a Comment</h3>
+<input type="text" id="name" placeholder="Your name">
+<textarea id="comment" placeholder="Your comment"></textarea>
+<button id="submitComment">Submit</button>`,
+
+clubs: `<h1>Exploring Campus Clubs and Activities</h1>
+
+<p>by Gragasin, Jason Berg | Published: April 5, 2026</p>
+<p>Views: 7,234</p>
+<div>
+<p>Joining campus clubs is a great way to meet new people and discover new interests...</p>
+<p>From volunteering groups to hobby clubs, students can find their passion...</p>
+<p>Participating in events develops teamwork and leadership skills...</p>
+<p>Club activities also enhance networking opportunities and personal growth...</p>
+</div>
+<h2>Comments</h2>
+<div class="comment"><strong>Anna Lee:</strong> Loved joining the photography club!</div>
+<div class="comment"><strong>Mark Tan:</strong> Drama club events are fun and enriching!</div>
+<h3>Leave a Comment</h3>
+<input type="text" id="name" placeholder="Your name">
+<textarea id="comment" placeholder="Your comment"></textarea>
+<button id="submitComment">Submit</button>`,
+
+community: `<h1>Finding Your Community and Passion in College</h1>
+
+<p>by Manalo, Monica | Published: March 28, 2026</p>
+<p>Views: 10,512</p>
+<div>
+<p>Finding a supportive community helps students thrive in college...</p>
+<p>Engaging in study groups and campus activities builds connections...</p>
+<p>Following personal passions alongside academics increases happiness...</p>
+<p>Community involvement encourages collaboration and personal growth...</p>
+</div>
+<h2>Comments</h2>
+<div class="comment"><strong>Lara Cruz:</strong> Study groups really helped me stay motivated!</div>
+<div class="comment"><strong>Kevin Lim:</strong> Joining the debate team was a great experience!</div>
+<h3>Leave a Comment</h3>
+<input type="text" id="name" placeholder="Your name">
+<textarea id="comment" placeholder="Your comment"></textarea>
+<button id="submitComment">Submit</button>`
+};
+
+const modal = document.getElementById('modal');
+const modalBody = document.getElementById('modalBody');
+const openBtns = document.querySelectorAll('.btn-open');
+const closeBtn = document.querySelector('.closeBtn');
+
+openBtns.forEach(btn=>{
+btn.addEventListener('click',()=>{
+const articleKey = btn.getAttribute('data-article');
+modalBody.innerHTML = articlesContent[articleKey];
+modal.classList.add('visible');
+modal.style.display='block';
+modal.scrollIntoView({behavior:'smooth'});
+addCommentFunction();
+});
+});
+
+closeBtn.addEventListener('click',()=>{
+modal.classList.remove('visible');
+setTimeout(()=>{modal.style.display='none';},500);
+});
+
+function addCommentFunction(){
+const submitComment = document.getElementById('submitComment');
+if(submitComment){
+submitComment.onclick = ()=>{
+const name = document.getElementById('name').value.trim();
+const comment = document.getElementById('comment').value.trim();
+if(name && comment){
+const div = document.createElement('div');
+div.className='comment';
+div.innerHTML=`<strong>${name}:</strong> ${comment}`;
+submitComment.parentNode.insertBefore(div, submitComment);
+document.getElementById('name').value='';
+document.getElementById('comment').value='';
+}
+}
+}
+} </script>
+
+</body>
+</html>
